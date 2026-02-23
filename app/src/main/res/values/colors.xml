@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="purple_primary">#6C63FF</color>
+    <color name="purple_dark">#4A42D6</color>
+    <color name="indigo_deep">#3D35A8</color>
+
+    <!-- Neutral tones -->
+    <color name="background">#1A1A2E</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Translucent white variants -->
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_50">#80FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+</resources>

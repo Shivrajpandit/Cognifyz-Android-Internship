@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    tools:context="com.example.implementnavigation.MainActivity">
+
+    <!-- ── Gradient Header ── -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingTop="52dp"
+        android:paddingBottom="24dp"
+        android:paddingLeft="24dp"
+        android:paddingRight="24dp"
+        android:background="@drawable/gradient_background">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🗺️"
+            android:textSize="56sp"
+            android:layout_marginBottom="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nav_title"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:letterSpacing="0.03"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/nav_subtitle"
+            android:textSize="12sp"
+            android:textColor="@color/white_50"
+            android:textStyle="italic"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- ── Scrollable Dashboard ── -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select a Task to Explore"
+                android:textColor="@color/white_70"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Task 1 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask1"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 1: Hello World 👋"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 2 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask2"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 2: Button Interaction 🖱️"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 3 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask3"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 3: List Display 📋"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 4 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask4"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 4: Basic UI Layout 🎨"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 5 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask5"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 5: Fetch &amp; Display 📰"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 6 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask6"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 6: Simple Form 📝"
+                android:textColor="@color/white"
+                android:layout_marginBottom="12dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+            <!-- Task 7 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnTask7"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Task 7: Database SQLite 🗄️"
+                android:textColor="@color/white"
+                android:layout_marginBottom="24dp"
+                app:backgroundTint="@color/purple_primary"
+                app:cornerRadius="12dp"
+                app:elevation="4dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Hello World</string>
+    <string name="hello_world">Hello, World!</string>
+    <string name="welcome_message">Welcome to my first Android app.\nBuilt with ❤️ using Android Studio.</string>
+    <string name="tagline">Cognifyz Android Internship — Task 2</string>
+    <string name="btn_click_me">Click Me! 🎉</string>
+    <string name="toast_message">🎊 Button Clicked! Hello from Cognifyz!</string>
+    <string name="app_credit">© 2025 HelloWorld App</string>
+
+    <!-- Task 3: List Display -->
+    <string name="list_activity_title">My Favourite Things 🌟</string>
+    <string name="list_subtitle">Cognifyz Android Internship — Task 3</string>
+    <string name="list_empty">No items to display.</string>
+
+    <!-- Task 4: Basic UI Layout -->
+    <string name="ui_title">Basic UI Layout 🎨</string>
+    <string name="ui_subtitle">Cognifyz Android Internship — Task 4</string>
+    <string name="hint_name">Enter your name…</string>
+    <string name="hint_feedback">Write your feedback…</string>
+    <string name="label_name">Your Name</string>
+    <string name="label_feedback">Feedback</string>
+    <string name="label_interests">Select Interests</string>
+    <string name="label_experience">Experience Level</string>
+    <string name="label_notifications">Enable Notifications</string>
+    <string name="chk_android">Android Development</string>
+    <string name="chk_design">UI / UX Design</string>
+    <string name="chk_backend">Backend Engineering</string>
+    <string name="rb_beginner">Beginner</string>
+    <string name="rb_intermediate">Intermediate</string>
+    <string name="rb_advanced">Advanced</string>
+    <string name="btn_submit">Submit ✨</string>
+    <string name="toast_submit">Form submitted! Thanks for your feedback 🎉</string>
+    <string name="toast_name_empty">⚠️ Please enter your name first!</string>
+
+    <!-- Task 6: Simple Form -->
+    <string name="form_title">Simple Form 📝</string>
+    <string name="form_subtitle">Cognifyz Android Internship — Task 6</string>
+    <string name="form_hint_name">e.g. Shivraj Pandit</string>
+    <string name="form_hint_email">e.g. shivraj@example.com</string>
+    <string name="form_hint_phone">e.g. +91 98765 43210</string>
+    <string name="form_hint_message">Write your message here…</string>
+    <string name="form_btn_submit">Submit Form 🚀</string>
+    <string name="form_btn_clear">Clear All Fields</string>
+    <string name="form_toast_name_empty">⚠️ Please enter your full name!</string>
+    <string name="form_toast_email_empty">⚠️ Please enter your email address!</string>
+    <string name="form_toast_email_invalid">❌ Please enter a valid email address!</string>
+    <string name="form_toast_phone_empty">⚠️ Please enter your phone number!</string>
+    <string name="form_toast_message_empty">⚠️ Please enter a message!</string>
+    <string name="form_toast_success">🎉 Thank you, %1$s! Form submitted successfully.</string>
+    <string name="form_toast_cleared">🗑️ Form cleared!</string>
+
+    <!-- Task 5: Fetch and Display Data -->
+    <string name="fetch_title">Tech Articles 📰</string>
+    <string name="fetch_subtitle">Cognifyz Android Internship — Task 5</string>
+    <string name="fetch_loading">Fetching data…</string>
+    <string name="fetch_btn_refresh">Refresh Feed 🔄</string>
+    <string name="fetch_item_read_more">Read more →</string>
+
+    <!-- Task 7: Basic Database Usage -->
+    <string name="db_title">User Preferences 🗄️</string>
+    <string name="db_subtitle">Cognifyz Android Internship — Task 7</string>
+    <string name="db_hint_username">e.g. Shivraj Pandit</string>
+    <string name="db_btn_save">Save to Database 💾</string>
+    <string name="db_empty">No records yet. Add one above!</string>
+    <string name="db_toast_username_empty">⚠️ Please enter a username!</string>
+    <string name="db_toast_saved">✅ Saved preference for %1$s</string>
+    <string name="db_toast_error">❌ Failed to save. Please try again.</string>
+    <string name="db_toast_cleared">🗑️ All records cleared!</string>
+    <string name="db_toast_nothing_to_clear">ℹ️ No records to clear.</string>
+
+    <!-- Task 8: Implement Navigation -->
+    <string name="nav_title">Dashboard 🧭</string>
+    <string name="nav_subtitle">Cognifyz Android Internship — Task 8</string>
+
+</resources>
